@@ -6,7 +6,7 @@
 }
 
 html {
-  scroll-behavior: smooth; /
+  scroll-behavior: smooth; 
 }
 
 body {
@@ -86,7 +86,7 @@ body {
   padding: 30px;
   margin-bottom: 25px;
   border-radius: 8px;
-  text-align: center
+  text-align: center;
   border: 3px solid #000000;
   transition: 0.2s;
 }
